@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ClientRepo/ClientRepo.csproj" Id="50dd83d4-ea73-4c1b-a710-0bd29b09ac79" />
+  <Project Path="ReposAPI/ReposAPI.csproj" Id="d29de75c-40d2-4304-9395-0fd84a1bb008" />
+</Solution>

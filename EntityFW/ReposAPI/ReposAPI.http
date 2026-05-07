@@ -1,0 +1,6 @@
+@ReposAPI_HostAddress = http://localhost:5033
+
+GET {{ReposAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
